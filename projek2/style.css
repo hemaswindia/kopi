@@ -1,0 +1,517 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body-index{
+    background-color: rgb(121, 46, 46);
+    margin: 0%;
+    padding: 0%;
+}
+
+.container-navbar{
+    
+    background-color: rgb(69, 13, 13);
+    margin: 0%;
+    padding: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.ul-navbar{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+}
+
+.li-navbar{
+    color: white;
+    font-size: xx-large;
+   
+}
+
+.container-footer{
+   
+    background-color: rgb(236, 235, 235);
+    margin: 0%;
+    width: 100%;
+    padding: 20px;
+}
+
+.ul-footer{
+     display: flex;
+    justify-content: center;
+    list-style-type: none;
+    gap: 100px;
+}
+
+.li-footer{
+    color: rgb(246, 241, 241);
+    font-size: xx-large;
+}
+
+.a-footer{
+    color: rgb(18, 17, 17);
+    padding: 10px 20px;    /* Atas-Bawah 10px, Kiri-Kanan 20px */
+    display: inline-block;    /* WAJIB agar padding berfungsi sempurna */
+    border-radius: 8px;       /* Opsional: Membuat sudut background melengkung */
+    transition: 0.3s;
+}
+
+.li-footer a:hover {
+   background-color: rgb(250, 0, 0);
+}
+
+/* Pastikan namanya sama dengan class di HTML: container-content */
+.container-content {
+    background-color: rgb(69, 13, 13);
+    display: flex;           /* Mengaktifkan flexbox */
+    justify-content: center;  /* Memindahkan konten (gambar) ke tengah horizontal */
+    align-items: center;      /* Menjaga di tengah secara vertikal (jika ada tinggi) */
+    width: 100%;             /* Memastikan container selebar layar */
+    padding: 50px ;
+    gap: 70px;
+}
+
+.content-gambar {
+    height: 30%;
+    width: 30%;
+    /* display: flex dan justify-items di sini tidak diperlukan untuk memindah gambar itu sendiri */
+}
+
+
+.footer-dua{
+   
+    background-color: rgb(236, 235, 235);
+    margin: 0%;
+    width: 100%;
+    padding: 20px;
+}
+
+.ul-dua{
+     display: flex;
+    justify-content: center;
+    list-style-type: none;
+    gap: 100px;
+}
+
+.li-dua{
+    color: rgb(246, 241, 241);
+    font-size: xx-large;
+}
+
+.a-dua{
+    color: rgb(18, 17, 17);
+    padding: 10px 20px;    /* Atas-Bawah 10px, Kiri-Kanan 20px */
+    display: inline-block;    /* WAJIB agar padding berfungsi sempurna */
+    border-radius: 8px;       /* Opsional: Membuat sudut background melengkung */
+    transition: 0.3s;
+}
+
+.li-dua a:hover {
+   background-color: rgb(250, 0, 0);
+}
+
+.content-dua {
+    background-color: rgb(69, 13, 13); /* Hapus 'w' di sini */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 50px 0; /* Memberi jarak atas bawah 50px, kiri kanan 0 */
+    gap: 70px;
+}
+
+.gambar-dua {
+    height: 30%;
+    width: 30%;
+    /* display: flex dan justify-items di sini tidak diperlukan untuk memindah gambar itu sendiri */
+}
+
+
+/* BOOKING.HTML START */
+
+.booking-body{
+    margin: 0%;
+    padding: 0%;
+    background-color: brown;
+}
+
+.booking-navbar{
+    background-color: rgb(255, 255, 255);
+    margin: 0%;
+    width: 100%;
+    padding: 40px;
+     margin-top: 20px;
+     margin-bottom: 30px;
+}
+
+.ul-booking{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    list-style-type: none;
+}
+
+.li-booking{
+    font-size: xx-large;
+}
+
+.menu-satu{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-dua{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-tiga{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-empat{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-lima{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-enam{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-tujuh{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.menu-delapan{
+    display: flex;          /* Membuat konten berjejer ke samping */
+    align-items: center;     /* Menyejajarkan gambar & teks di tengah secara vertikal */
+    justify-content: center; /* Membuat gambar & teks berada di tengah halaman */
+    
+    background-color: white;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;     /* Jarak antar menu */
+    gap: 20px;              /* Jarak antara gambar dan tulisan */
+}
+
+.booking-dua{
+    height: 100px;
+    width: 100px;
+    object-fit: cover;       /* Agar gambar tidak gepeng */
+    border-radius: 10px;     /* Opsional: mempercantik sudut gambar */
+}
+   /* Hapus margin bawaan <p> agar benar-benar sejajar */
+.p-booking {
+    margin: 0;
+    font-weight: 200;     /* Opsional: agar teks lebih jelas */
+    min-width: 150px;        /* Menjaga agar teks punya ruang cukup */
+}
+
+/*  BOOKING.HTML END */
+
+
+/* KOPI.HTML START */
+
+.body-kopi{
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(100, 42, 42);
+}
+
+.navbar-kopi{
+    background-color: white;
+    margin: 0%;
+    padding: 50px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.ul-kopi{
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.li-kopi{
+    font-size: xx-large;
+}
+
+.jenis-kopi{
+    background-color: white;
+    margin: 0%;
+    padding: 10px;
+    width: 100%;
+    margin-top: 20px;
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+}
+
+.jenis-kopi img{
+     display: block;    /* Mengubah gambar menjadi blok agar margin auto berfungsi */
+    margin: 0 auto;   /* Menempatkan gambar di tengah secara horizontal */
+    max-width: 100%;  /* Memastikan gambar tidak melewati batas container */
+    height: auto;
+}
+
+.k-kopi{
+    font-size: x-large;
+    text-align: center;
+}
+
+.content-penyajian{
+    background-color: white;
+    margin: 0%;
+    padding: 10px;
+    width: 100%;
+    margin-top: 20px;
+    grid-template-columns: 2fr 3fr;
+    display: grid;
+}
+
+.penyajian-kopi{
+    gap: 40px;
+    padding: 20px;
+}
+
+.penyajian-kopi img {
+    display: block;    /* Mengubah gambar menjadi blok agar margin auto berfungsi */
+    margin: 0 auto;   /* Menempatkan gambar di tengah secara horizontal */
+    max-width: 100%;  /* Memastikan gambar tidak melewati batas container */
+    height: auto;
+}
+
+.p-kopi{
+    font-size: x-large;
+    text-align: center;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+
+.manfaat-body{
+    background-color: rgb(92, 39, 39);
+}
+
+.manfaat-navbar{
+    background-color: rgb(255, 255, 255);
+    margin: 0%;
+    padding: 40px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.ul-manfaat{
+    justify-content: center;
+    align-items:center ;
+    display: flex;
+}
+
+.li-manfaat{
+    font-size: xx-large;
+    list-style-type: none;
+}
+
+.content-manfaat{
+    background-color: white;
+    margin: 0%;
+    padding: 50px;
+    width: 100%;
+    margin-top: 50px;
+    text-align: center;
+    flex-direction: column;
+}
+
+.gambar-manfaat {
+    height: 30%;
+    width: 30%;
+    margin-bottom: 50px;
+}
+
+.p-manfaat{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+   margin-bottom: 10px;
+    text-align: justify;  /* tulisan agar rata kanan dan kiri */
+}
+
+.p-manfaatsatu{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+   margin-bottom: 10px;
+   text-align: justify;
+}
+
+.p-manfaatdua{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+    text-align: justify;
+}
+
+.p-manfaatiga{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+    text-align: justify;
+}
+
+.p-manfaatempat{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+    text-align: justify;
+}
+
+.p-manfaatlima{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+    text-align: justify;
+}
+
+.p-manfaatenam{
+   margin-left: 300px;
+   margin-right: 300px;
+   display: flex;
+    text-align: justify;
+}
+
+.body-sejarah{
+    background-color: rgb(80, 28, 28);
+    margin: 0%;
+    padding: 0%;
+}
+
+.navbar-sejarah{
+    background-color: white;
+    margin: 0%;
+    padding: 50px;
+    width: 100%;
+    margin-top: 20px;
+   
+}
+
+.ul-sejarah{
+     justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.li-sejarah{
+    font-size: xx-large;
+    color: black;
+    list-style: none;
+}
+
+.content-sejarah{
+    background-color: white;
+    margin: 0%;
+    padding: 50px;
+    width: 100%;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.gambar-sejarah{
+    height: 25%;
+    width: 25%;
+    margin-bottom: 30px;
+
+}
+
+.grid-tulisan{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.tulisan-utama{
+    grid-column: span 2;           /* Memanjang 2 kolom */
+    text-align: justify;           /* Rata kanan-kiri */
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd; /* Opsional: garis tipis pemisah */
+    padding-bottom: 20px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+
+
+.kolom{
+    text-align: justify;
+    margin-left: 100px;
+    margin-right: 50px;
+
+}
+
+.kolom p{
+        margin-bottom: 30px;
+}
+
